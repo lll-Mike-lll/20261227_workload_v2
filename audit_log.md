@@ -147,3 +147,4 @@
 - **[18:26]** Updated **SA Free Time / Day** header strip in `src/components/TaskTimeline.tsx` to display free hours only for dates `>= today` (past dates show `—`).
 - **[18:36]** Updated **All Team** timeline (`src/components/TaskTimeline.tsx`): expanded all 8 SA members in the table (no 5-row vertical cap in All Team view, sorted `ITA-01`..`ITA-08`) and replaced `XR / YT` cells with per-SA **Free Time** (`Xh`) cells for every working day/hour `>= today` (hover shows exact free/busy hours & reqs).
 - **[2026-12-28 07:27]** Created `.gitignore` covering `node_modules/`, `dist/`, local SQLite database files (`data/*.db*`), `.env*`, logs, and OS/editor files.
+- **[2026-12-28 07:41]** Created comprehensive `README.md` documenting architecture, database schema, working hours/holidays, 30-day KPI rules, timeline projection, Draft Assign forecasting, pages guide, and setup instructions, and pushed to GitHub.
